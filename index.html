@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de productos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="contenedor">
+      <h1>Buscador de productos - by F. Gomez</h1>
+        <form id="formulario-busqueda" class="formulario">
+            <label for="campo-busqueda">Buscar producto</label>
+            <div class="formulario-fila">
+                <input type="text" id="campo-busqueda" name="search" autocomplete="off">
+                <button type="submit" id="boton-buscar">Buscar</button>
+            </div>
+        </form>
+        <!-- Mensajes de estado: carga, errores y búsquedas sin resultados -->
+        <p id="mensaje" class="mensaje" aria-live="polite" hidden></p>
+        <!-- Historial de búsquedas recientes (máximo 5) -->
+        <section id="seccion-historial" class="seccion-historial" hidden>
+            <h2>Búsquedas recientes</h2>
+            <div id="contenedor-historial" class="contenedor-historial"></div>
+        </section>
+        <!-- Total de resultados de la búsqueda visible -->
+        <p id="total-resultados" class="total-resultados" hidden></p>
+
+        <nav id="paginacion" class="paginacion" aria-label="Paginación de resultados" hidden>
+            <button type="button" id="boton-anterior">Anterior</button>
+            <span id="indicador-pagina"></span>
+            <button type="button" id="boton-siguiente">Siguiente</button>
+        </nav>
+        <!-- resultados -->
+        <section id="resultados" class="resultados"></section>
+    </main>
+    <!-- Botón flotante para volver arriba; aparece al bajar la página -->
+    <button type="button" id="boton-subir" class="boton-subir" hidden>Subir arriba</button>
+    <script src="js/app.js" defer></script>
+</body>
+</html>

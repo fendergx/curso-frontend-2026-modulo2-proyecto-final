@@ -18,5 +18,6 @@ Aplicación web de búsqueda de productos con **HTML, CSS y JavaScript puro**, q
 - Manejo de errores con `try / catch / finally`, validación de `response.ok` y mensajes para errores de red o búsquedas sin resultados.
 - Textos renderizados con `textContent` para evitar XSS.
 - Publicación en GitHub Pages.
+- Extra: se agregó un botón «Subir arriba», que aparece al bajar la página y vuelve al inicio con desplazamiento suave.
 
 Para la guía completa, abre el [PDF del proyecto final](Proyecto-final-buscador-productos-js-M2.pdf).
